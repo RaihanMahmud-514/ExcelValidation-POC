@@ -1,0 +1,10 @@
+.idea
+target
+excelvalidation-POC.iml
+Data
+DataVault
+Reports
+Config/Credentials.json
+ReportsVault
+out
+Screenshots
